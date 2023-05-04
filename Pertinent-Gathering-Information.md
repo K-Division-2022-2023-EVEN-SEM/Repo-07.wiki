@@ -1,0 +1,1 @@
+|Sl no|Components used|Mechanism or woring principle defined|links|
