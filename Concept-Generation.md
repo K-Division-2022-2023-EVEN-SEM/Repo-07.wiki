@@ -16,5 +16,6 @@
 # C.Morphological chart
 # D.Generated concepts
 1.
-![Screenshot 2023-05-04 185012](https://user-images.githubusercontent.com/131380693/236216917-47c0bcf9-45d3-4e2d-85bc-9d7970886ece.png)
+![Screenshot 2023-05-04 185012](https://user-images.githubusercontent.com/131380693/236217165-3e8efd46-ea40-41d5-989b-5d69d0a0377c.png)
+
 
