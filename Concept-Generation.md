@@ -1,5 +1,5 @@
 # A.List of functions
-1.Collection tray for shuffled cards
+# 1.Collection tray for shuffled cards
 # 2.Entertainment during wait time
 # 3.Play music during wait time
 # 4.Able to resolve jamming
