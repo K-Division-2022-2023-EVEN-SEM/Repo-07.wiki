@@ -1,7 +1,7 @@
 |Sl no|Components used|Mechanism or woring principle identifined|links|
 |-----|---------------|-----------------------------------------|-----|
 |1|IR Censor|It is commonly used in automatic card shuffler and to detect the presence of the card and ensure that they are properly shuffled.In a card shuffler IR censors are typically placed at the top and the bottom the shuffler, where the card are inserted and dispensed.|
-|2|Servo motor|  
+|2|Servo motor|It is used to control the movement of the shuffling mechanism.The function of the servo motor in a card shuffler machine is to move the the shuffling mechanismIt is used to control the movement of the shuffling mechanism.The function of the servo motor in a card shuffler machine is to move the the shuffling mech in a specific direction and for a specific distance based on on the input from the machines control system.|
 |3|Arduino board| Arduino is a microcontroller that is often used in card shufflers to control the shuffling process .Arduino boards are compact and can be programmed to control various components of card shuffler ,such as motors, sensors and LED display.  |
-|4|Stopping Barrier|
-|5|LED Indicator|
+|4|Stopping Barrier|A stopping barrier in a card shuffler machine is a mechanism that prevents the cards from being shuffled continuously without any breaks. It is an important safety feature that ensures the machine does not overload or malfunction due to excessive use.|
+|5|LED Indicator|It serves as a status indicator to let users know when the shuffler is operating and when it has completed a shuffle cycle.|
