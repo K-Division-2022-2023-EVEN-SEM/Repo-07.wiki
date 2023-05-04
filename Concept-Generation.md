@@ -9,7 +9,8 @@
  8.Able to dismantle the model
 
 # B.Function tree
-![Screenshot 2023-05-04 183719](https://user-images.githubusercontent.com/131380693/236213675-c56dab9d-4edf-4199-9622-b9532d0f7549.png)
+![Screenshot 2023-05-04 184159](https://user-images.githubusercontent.com/131380693/236214864-6e4f9462-211e-42c3-b768-b652d89fd914.png)
+
 
 
 # C.Morphological chart
