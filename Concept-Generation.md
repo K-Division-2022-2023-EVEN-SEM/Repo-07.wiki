@@ -17,5 +17,8 @@
 # D.Generated concepts
 1.
 ![Screenshot 2023-05-04 185012](https://user-images.githubusercontent.com/131380693/236217165-3e8efd46-ea40-41d5-989b-5d69d0a0377c.png)
+2.
+![Screenshot 2023-05-04 185252](https://user-images.githubusercontent.com/131380693/236217666-72468e74-4b65-4ad6-824a-a1d68fb233d2.png)
+
 
 
