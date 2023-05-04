@@ -1,3 +1,3 @@
 # A.List of functions
-## B.Function tree
-### C.Morphological chart
+# B.Function tree
+# C.Morphological chart
