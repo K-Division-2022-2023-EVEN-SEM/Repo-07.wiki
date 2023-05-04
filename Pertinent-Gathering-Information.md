@@ -2,6 +2,6 @@
 |-----|---------------|-----------------------------------------|-----|
 |1|IR Censor|
 |2|Servo motor|
-|3|Arduino board
+|3|Arduino board|
 |4|Stopping Barrier|
 |5|LED Indicator|
