@@ -19,7 +19,7 @@
 ## SubSystem 1 COLLECTING THE CARDS
 
 ## SubSystem 2 SHUFFLING THE CARDS
-![Screenshot 2023-05-17 152643](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/98a510f9-4364-49d3-9e77-d33d9145774e)
+![Screenshot 2023-05-17 154920](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/542cfcf8-ff5f-4098-9a7b-90f31d63acdd)
 
 ## Subsystem 3 DISPENSE THE SHUFFLED CARDS
 
