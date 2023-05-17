@@ -25,6 +25,7 @@
 
 
 ## Subsystem 3 DISPENSE THE SHUFFLED CARDS
+![Flowchart ss 3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131143096/562e46a9-0e6d-4027-94e7-9561114bd646)
 
 
 
