@@ -17,8 +17,11 @@
 
 # 6.4 FLOW CHART
 ## SubSystem 1 COLLECTING THE CARDS
+![team 07 ss 1](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/130588265/73243ffa-d769-4394-8250-cb41833bf62d)
+
 
 ## SubSystem 2 SHUFFLING THE CARDS
+
 
 ## Subsystem 3 DISPENSE THE SHUFFLED CARDS
 
