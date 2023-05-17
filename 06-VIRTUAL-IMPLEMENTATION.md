@@ -21,6 +21,7 @@
 
 
 ## SubSystem 2 SHUFFLING THE CARDS
+![Screenshot 2023-05-17 155144](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/05412bb4-21e0-4d4f-bb3c-ecd85551cdf8)
 
 
 ## Subsystem 3 DISPENSE THE SHUFFLED CARDS
