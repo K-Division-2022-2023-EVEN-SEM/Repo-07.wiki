@@ -24,6 +24,23 @@
 
 
 # 6.2 3D MODELING
+![WhatsApp Image 2023-06-09 at 23 16 33](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/fe90aeae-495d-474c-8f35-450f21bf303d)
+
+![WhatsApp Image 2023-06-09 at 23 18 19](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/5a863a51-22dc-4b42-9f8b-6ad03edb2c27)
+
+
+![WhatsApp Image 2023-06-09 at 23 19 26 (1)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/5b15a6ad-646f-4530-b41c-9a601ddea2f8)
+
+![WhatsApp Image 2023-06-09 at 23 20 42](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/4e210009-6590-4876-a902-036b3135fcf1)
+
+![WhatsApp Image 2023-06-09 at 23 21 22](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/cf427d95-484c-49e8-9167-41fb163abe37)
+
+![WhatsApp Image 2023-06-09 at 23 22 06](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/b8e9c5a8-13c4-4819-84b7-ad73b14d5a93)
+
+![WhatsApp Image 2023-06-09 at 23 22 06](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/fc5be744-9a57-46a2-9bd8-81f80f4191d5)
+
+![WhatsApp Image 2023-06-09 at 23 23 47](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/a4e77476-6016-4826-99f1-273593d89da7)
+
 
 
 # 6.3 CIRCUIT DIAGRAM 
