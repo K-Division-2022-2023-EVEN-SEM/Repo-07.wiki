@@ -13,6 +13,8 @@
 
 ## Subsystem 2
 ## Subsystem 3
+![WhatsApp Image 2023-06-09 at 17 05 03](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/a94ac895-519e-410c-9f04-1c125c1845f5)
+
 
 # 6.2 3D MODELING
 
