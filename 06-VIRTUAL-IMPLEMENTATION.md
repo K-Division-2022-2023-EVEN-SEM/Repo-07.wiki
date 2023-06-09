@@ -12,10 +12,11 @@
 
 
 ## Subsystem 2
-![IMG_20230609_163236](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/9b80b1d0-dd45-42c6-8ee6-241720cefd76)
-![IMG_20230609_163318](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/33bf6eac-98a0-4227-b176-ace574599495)
-![IMG_20230609_163407](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/6d0dc085-b82d-434b-b01f-b39ac2cfed43)
-![IMG_20230609_163344](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/8097e895-4633-430c-936c-600b44a9005b)
+![WhatsApp Image 2023-06-09 at 22 54 33](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/902e9264-e361-427e-9e51-69f769e1cc77)
+![WhatsApp Image 2023-06-09 at 22 54 33](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/fbc8ea89-edcf-407b-b8b1-c6455b7ff6db)
+![WhatsApp Image 2023-06-09 at 22 54 33](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/f9dd8a80-8985-4072-a43f-4dd315d8c74f)
+![WhatsApp Image 2023-06-09 at 22 54 32](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/dc381ca8-46a9-4ea0-8472-8703fd9a2571)
+
 
 
 ## Subsystem 3
