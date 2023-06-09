@@ -88,5 +88,7 @@
 
 
 # 6.7 3D MODEL
+![WhatsApp Image 2023-06-09 at 23 12 27](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/5887a670-c7a7-4c62-9501-deade390d32d)
+
 
                       
