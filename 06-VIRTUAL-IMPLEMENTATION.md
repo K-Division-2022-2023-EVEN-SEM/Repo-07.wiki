@@ -1,5 +1,7 @@
 # 6.1 2D SKETCHES OF ALL PARTS
 ## Subsystem 1
+![IMG_20230609_164432](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/2f131dd6-6e44-4116-ad00-c64f37f2476f)
+
 ## Subsystem 2
 ## Subsystem 3
 
