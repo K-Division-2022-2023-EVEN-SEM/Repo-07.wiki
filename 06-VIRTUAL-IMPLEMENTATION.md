@@ -50,6 +50,19 @@
 
 
 # 6.5 BILLS OF MATERIALS (BOM)
+|Sl No|Material|Qunatity|Description|
+|-----|--------|--------|-----------|
+|1|Arduino Mega|1||
+|2|Servo motor|2||
+|3|DC motor|2||
+|4|Acrylic sheet|||
+|6|Foam sheet|||
+|7|Rack and Pinion|||
+|8|Jumper wires|||
+|9|Nut and Bolt|||
+|10|LED|||
+|11|Cards|||
+|12|IR sensor|||
 
 
 # 6.6 MECHANISMS AND RESOURCE SPECIFICATIONS
