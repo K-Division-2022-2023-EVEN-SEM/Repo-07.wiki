@@ -125,3 +125,33 @@ T=(mgD)/2
  =3.7    (Suitable for 30 RPM)
 
 In our course project we have used 30rpm dc motor for output tray.
+
+
+## SERVO MOTOR CALCULATIONS
+
+Volume of the foam sheet=(5.6*8*0.5)-(3*2*0.5)
+
+                        =19.4cm^3
+
+
+Mass of the foam sheet=Volume*Density
+
+                      =19.4*1
+
+                      =19.4g
+
+T=(mgD)/2
+
+=(19.4*9.8*0.03)/2
+
+=1.71
+
+In our course project we use tower pro SG-90 Servo motor.
+
+
+
+
+
+
+
+
