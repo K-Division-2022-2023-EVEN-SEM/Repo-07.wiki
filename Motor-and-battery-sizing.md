@@ -76,7 +76,7 @@ T=(mgD)/2
 
  =1.80 (Suitable for 60 RPM)
 
-
+In our course project we have used 60rpm dc motor to shift the base.
 
 
 **DC MOTOR 3-30RPM**
@@ -123,3 +123,5 @@ T=(mgD)/2
  =(0.21627*9.8*3.5)/2
 
  =3.7    (Suitable for 30 RPM)
+
+In our course project we have used 30rpm dc motor for output tray.
