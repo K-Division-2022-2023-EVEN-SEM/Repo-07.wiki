@@ -69,20 +69,30 @@
 
 
 # 6.5 BILLS OF MATERIALS (BOM)
-|Sl No|Material|Qunatity|Description|
-|-----|--------|--------|-----------|
-|1|Arduino Mega|1||
-|2|Servo motor|2||
-|3|DC motor|2||
-|4|Acrylic sheet|||
-|6|Foam sheet|||
-|7|Rack and Pinion|||
-|8|Jumper wires|||
-|9|Nut and Bolt|||
-|10|LED|||
-|11|Cards|||
-|12|IR sensor|||
-
+| Sl No| Part Name | Name of the consumable| Specification | Quantity |
+|------|-----------|-----------------------|---------------|----------|
+|1|Collection box, Input tray| Foam sheet| 2ft*2ft*5mm |1|
+|2|Collection box and body| L clamp | 1 inch| 8|
+|3|Shuffling box| Bolt| M5*20mm| 12|
+|4|Shuffling box| Nut | M5 | 12|
+|5|Shuffling box| Bolt | M4*20mm| 4|
+|6|Shuffling box| Nut | M4| 4| 
+|7|Shuffling box| Fevikwik |1 Tube| 1|
+|8|Shuffling motor | Nut and Bolt| M2*10mm | 2 |
+|9|Shuffling motor| Bolt | M4**30mm | 15 |
+|10|Base plate | Fevikwik | 1 Tube | 1|
+|11|Output box | Fevikwik | 1 Tube | 1|
+|12|Shuffling box body| Nut and Bolt| M2*20mm| 4|
+|13|Shuffling motor and body| Nut and Bolt | M5*100mm |4|
+|14|Outer body| Acrylic sheet| 350mm*210mm | 2|
+|15|Outer body| Nut and Bolt | M4*30mm | 20 |
+|16|Outer body| L clamp |1 Inch | 4 |
+|17|Diverging plate| Foam sheet|  2ft*1ft*2mm | 1 |
+|18|Shuffling platform| L clamp| 0.5 Inch | 10|
+|19|Shuffling platform| Nut and bolt |M4*10mm |10|
+|20|Shuffling motor| U clamp | 0.5 inch| 1|
+|21|Input path| Nylon rod | 4mm*25cm | 1|
+|22|Platform for electronics| Nut and bolt | M4*10mm | 10|
 
 # 6.6 MECHANISMS AND RESOURCE SPECIFICATIONS
 
