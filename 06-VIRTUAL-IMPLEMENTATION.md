@@ -54,6 +54,10 @@
 
 
 ## Subsystem 3 DISPENSE THE SHUFFLED CARDS
+![Screenshot 2023-07-18 152742](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/d1ab2082-438f-406b-842d-aba83fa01f2b)
+
+## COMPLETE CIRCUIT DIAGRAM
+![Screenshot 2023-07-14 111152](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/eddf8ab1-dd88-4110-a24f-28921c23ba5f)
 
 
 
