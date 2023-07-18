@@ -12,10 +12,10 @@ https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/1b7250
 
 
 
-# SPRINT 2
+# SPRINT
 
 
-https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/772ec242-042a-4964-9d5a-3ce7133acc88
+https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/dbc06147-fb3c-41d8-9475-45c3586bb099
 
 
 
@@ -29,5 +29,8 @@ https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/772ec2
 # SPRINT 3
 
 
-https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/20c974b6-f850-4f2d-8328-a08984b7f7f6
+
+https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/d2abb238-180e-4bd8-8083-0e834adcdf08
+
+
 
