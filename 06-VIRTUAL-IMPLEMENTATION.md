@@ -45,11 +45,12 @@
 
 
 # 6.3 CIRCUIT DIAGRAM 
-## SubSystem 1 COLLECTING THE CARDS
-![Circuit Diagram Subsystem 1](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131143096/a79ed1a8-57a1-43ec-a249-b9c677009947)
+## SubSystem 1 INPUT THE CARDS
+![Screenshot 2023-07-14 144053](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/29b88e7d-7b67-4f00-91ad-b6b38dc2a1e6)
+
 
 ## SubSystem 2 SHUFFLING THE CARDS
-![Circuit Diagram Subsystem 2](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131143096/7eafe509-63ee-4474-a70a-3e84d52e6a55)
+
 
 ## Subsystem 3 DISPENSE THE SHUFFLED CARDS
 ![Circuit Diagram Subsystem 3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131143096/166cf597-30ec-48a4-8e15-750de0e8354f)
