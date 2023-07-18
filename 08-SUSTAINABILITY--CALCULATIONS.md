@@ -13,5 +13,3 @@
 5.Using copper instead of steel rod, we can reduce embodied energy by 24.62%
 
 6.Using acrylic instead of nuts and bolts, we can reduce embodied energy by 23.50%
-
-7.Using Polycarbonate Sheets instead of Acrylic sheet, we can reduce embodied energy   by 14.53%
