@@ -50,10 +50,11 @@
 
 
 ## SubSystem 2 SHUFFLING THE CARDS
+![Screenshot 2023-07-18 152258](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/1430e2fe-eb54-428e-94bb-f08fe7d0e612)
 
 
 ## Subsystem 3 DISPENSE THE SHUFFLED CARDS
-![Circuit Diagram Subsystem 3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131143096/166cf597-30ec-48a4-8e15-750de0e8354f)
+
 
 
 # 6.4 FLOW CHART
