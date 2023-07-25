@@ -36,50 +36,8 @@ Tmax=T*1.5
 
 In our course project we have used 100rpm dc motor to rotate the wheel and dispense the card
 
-**DC MOTOR 2-60RPM**
 
-Volume of foam sheet= lbh
-
-                    =20*8*0.5
-
-                    =80cm^3
-
-
-Mass of foam sheet = Volume*Density
-
-                   =80*1 
-     
-                   =80g...........(1)
-
-
-Volume of rack= 23*0.81*1
-
-              =184cm^3
-
-Mass of rack= Volume *Density
-
-            =18.4*1.38
-
-            =25.392g ...........(2)
-
-
-Total mass of object = Mass of foam sheet + Mass of rack
-
-                     =80+25.392
-          
-                     =105.392g
-
-
-T=(mgD)/2
-
- =(105.392*9.8*3.5)/(2*1000)
-
- =1.80 (Suitable for 60 RPM)
-
-In our course project we have used 60rpm dc motor to shift the base.
-
-
-**DC MOTOR 3-30RPM**
+**DC MOTOR 2-30RPM**
 
 Volume of rack= 23*0.81*1
 
