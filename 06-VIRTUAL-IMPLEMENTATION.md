@@ -13,14 +13,12 @@
 
 ## Subsystem 2
 ![WhatsApp Image 2023-06-09 at 22 54 33](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/902e9264-e361-427e-9e51-69f769e1cc77)
-![WhatsApp Image 2023-06-09 at 22 54 33](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/fbc8ea89-edcf-407b-b8b1-c6455b7ff6db)
-![WhatsApp Image 2023-06-09 at 22 54 33](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/f9dd8a80-8985-4072-a43f-4dd315d8c74f)
+
 ![WhatsApp Image 2023-06-09 at 22 54 32](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/dc381ca8-46a9-4ea0-8472-8703fd9a2571)
 
 
 
 ## Subsystem 3
-![WhatsApp Image 2023-06-09 at 17 05 03](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/a94ac895-519e-410c-9f04-1c125c1845f5)
 
 
 # 6.2 3D MODELING
@@ -100,12 +98,13 @@
 |21|Input path| Nylon rod | 4mm*25cm | 1|
 |22|Platform for electronics| Nut and bolt | M4*10mm | 10|
 
-# 6.6 MECHANISMS AND RESOURCE SPECIFICATIONS
+
 
 
 # 6.7 3D MODEL
 ![Screenshot 2023-07-17 201312 (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/5771c6e9-ddb9-42d5-9ae7-b449705aaed1)
 
+[Project parts and assembly.zip](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/files/12156937/Project.parts.and.assembly.zip)
 
 
                       
