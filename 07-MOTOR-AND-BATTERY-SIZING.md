@@ -18,13 +18,13 @@ Volume=3.14*(3.5)^2*4
 
 Mass=Volume*Density
 
-    =153.53*0.00019
+    =153.53 * 0.00019
 
     =0.029kg
 
 T=(mgD)/2
 
-=(0.029*9.8*7)/2
+=(0.029 * 9.8 * 7)/2
 
 =0.99 kg-cm
 
@@ -39,30 +39,30 @@ In our course project we have used 100rpm dc motor to rotate the wheel and dispe
 
 **DC MOTOR 2-30RPM**
 
-Volume of rack= 23*0.81*1
+Volume of rack= 23 * 0.81 *  1
 
               =184cm^3
 
 Mass of rack= Volume *Density
 
-            =18.4*1.38
+            =18.4 * 1.38
 
             =25.392g 
 
-Volume of card=  63*88*0.3
+Volume of card=  63 * 88 * 0.3
 
               =1663.2 mm^3
 
               =1.6632 cm^3
 
 
-Mass of card =Volume *Density
+Mass of card =Volume * Density
 
-            =1.6632*0.8
+            =1.6632 * 0.8
 
             =1.3305g
 
-Volume of box = (16*17*0.4) +( 10*10*0.4*2)
+Volume of box = (16 * 17 * 0.4) +( 10 * 10 * 0.4 * 2)
 
               =108.8+80
  
@@ -78,7 +78,7 @@ Mass = Total mass of box
 
 T=(mgD)/2
 
- =(0.21627*9.8*3.5)/2
+ =(0.21627 *9.8 * 3.5)/2
 
  =3.7    (Suitable for 30 RPM)
 
@@ -87,7 +87,7 @@ In our course project we have used 30rpm dc motor for output tray.
 
 ## SERVO MOTOR CALCULATIONS
 
-Volume of the foam sheet=(5.6*8*0.5)-(3*2*0.5)
+Volume of the foam sheet=(5.6 * 8* 0.5)-(3 * 2* 0.5)
 
                         =19.4cm^3
 
