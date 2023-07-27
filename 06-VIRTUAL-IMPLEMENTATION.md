@@ -24,7 +24,6 @@
 
 
 # 6.2 3D MODELING
-![WhatsApp Image 2023-06-09 at 23 16 33](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/fe90aeae-495d-474c-8f35-450f21bf303d)
 
 ![WhatsApp Image 2023-06-09 at 23 18 19](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/5a863a51-22dc-4b42-9f8b-6ad03edb2c27)
 
@@ -42,8 +41,6 @@
 ![Screenshot 2023-07-25 183228](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131143096/9593c238-780b-4006-ac4d-ea75e8240bd3)
 ![Screenshot 2023-07-25 183258](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131143096/09e5f727-67ae-43a0-bd8f-6631f8abd91b)
 
-
-![WhatsApp Image 2023-06-09 at 23 23 47](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/a4e77476-6016-4826-99f1-273593d89da7)
 
 
 
