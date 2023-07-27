@@ -100,7 +100,7 @@ Mass of the foam sheet=Volume*Density
 
 T=(mgD)/2
 
-=(19.4*9.8*0.03)/2
+=(19.4 * 9.8* 0.03)/2
 
 =1.71
 
