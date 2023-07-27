@@ -69,14 +69,15 @@
 
 # 6.4 FLOW CHART
 ## SubSystem 1 COLLECTING THE CARDS
-![Screenshot 2023-06-09 163141](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/82c4ed52-615d-44f2-b982-ed992999dd60)
+![ss1](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131143096/74c3c98b-63aa-465a-a651-0f8ffc04cd00)
+
 
 ## SubSystem 2 SHUFFLING THE CARDS
-![Screenshot 2023-05-17 155144](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131399336/05412bb4-21e0-4d4f-bb3c-ecd85551cdf8)
+![ss2](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131143096/f169c05e-1b43-42eb-8c39-5fecfa38ed2c)
 
 
 ## Subsystem 3 DISPENSE THE SHUFFLED CARDS
-![Flowchart ss 3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131143096/562e46a9-0e6d-4027-94e7-9561114bd646)
+![ss3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131143096/28238914-cdb9-4d53-9316-022b02bc73ef)
 
 
 
