@@ -108,6 +108,19 @@ In our course project we use tower pro SG-90 Servo motor.
 
 ## ADAPTOR CALCULATIONS
 
+We are using 1 Servo motor and 2 DC motor in course project.
+
+For DC motor load current =300mA
+
+Factor of safety=1.2
+
+300 * 1.2 = 3.60mA
+
+For inserting the card we needed 100rpm DC motor and for shuffling the card we needed 30rpm DC motor.
+
+Therefore, we use 12V,0.5A adaptor.
+
+Servo motor is used to dispense the card. Hence, for that we use 5V adaptor.
 
 
 
