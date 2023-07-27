@@ -106,6 +106,8 @@ T=(mgD)/2
 
 In our course project we use tower pro SG-90 Servo motor.
 
+## ADAPTOR CALCULATIONS
+
 
 
 
