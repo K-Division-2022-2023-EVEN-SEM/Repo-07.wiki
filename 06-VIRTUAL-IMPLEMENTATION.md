@@ -50,16 +50,20 @@
 
 
 ## SubSystem 2 SHUFFLING THE CARDS
-![Screenshot 2023-07-27 202654](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/b70a4165-cd02-42f9-baa5-c0f642a9a169)
+![Screenshot 2023-07-18 152258](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/e422241b-6a71-4c50-a293-89f8cd5e6093)
+
+
 
 
 
 ## Subsystem 3 DISPENSE THE SHUFFLED CARDS
-![Screenshot 2023-07-27 202822](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/8c607379-3e57-434d-9bfd-2f7c69a4be05)
+![Screenshot 2023-07-27 202654](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/8776319e-e0f5-4faa-af22-bcfa6127387d)
+
 
 
 ## COMPLETE CIRCUIT DIAGRAM
-![Screenshot 2023-07-14 111152](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/eddf8ab1-dd88-4110-a24f-28921c23ba5f)
+![Screenshot 2023-07-27 202822](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/9d1cbf88-d2f7-4989-a9e1-f112494849c0)
+
 
 
 
