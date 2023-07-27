@@ -1,5 +1,6 @@
 
-![T 7](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/130588265/1e2978e7-0a0a-4d92-a011-2b18acfd7893)
+![WhatsApp Image 2023-07-27 at 22 40 42](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-07/assets/131380693/51a62fd9-d6a3-4d78-92dd-059d9f5b5120)
+
 
 ## Reduction In Embodied Energy
 1.Using Polycarbonate Sheets instead of Acrylic sheet, we can reduce embodied energy   by 14.53%
